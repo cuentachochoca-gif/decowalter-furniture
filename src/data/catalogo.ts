@@ -28,7 +28,7 @@ export const products: Product[] = [
   { id: 'tocador-60', category: 'tocadores', name: 'Tocador de 60 cm', image: 'tocador-60', price: 270 },
   { id: 'comoda-tocador', category: 'comodas', name: 'Cómoda tocador', image: 'comoda-tocador', price: 430 },
   { id: 'comoda-120', category: 'comodas', name: 'Cómoda de 1.20 m', image: 'comoda-120', price: 510 },
-  { id: 'ropero-180', category: 'roperos', name: 'Ropero de 1.80 m', image: 'ropero-180', price: 1100 },
+  { id: 'ropero-180', category: 'roperos', name: 'Ropero de 1.80 m', image: 'ropero-180', price: 1000 },
 ]
 
 export function imageSource(name: string, width: number) {
